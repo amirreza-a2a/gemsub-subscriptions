@@ -1,3 +1,10 @@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZVEExTg@us1.ssobfs.site:8388#US 🇺🇸 | @Raydikalx | C47CE8
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMQ3Zwcy0xOTktMTY4LTEzNi0xOTMtYmFrODQ0Mw==@49.51.39.148:443#US 🇺🇸 | @Raydikalx | DBEC27
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuODdjTTBMdjdZM1Q@66.163.117.245:443#GB 🇬🇧 | @Raydikalx | FEB850
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.10:6666#JP 🇯🇵 | @Raydikalx | 9FBC75
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.24.29:5555#JP 🇯🇵 | @Raydikalx | AE8501
+vless://03fcc618-b93d-6796-6aed-8a38c975d581@kuruish.org:443?security=tls&encryption=none&insecure=0&host=kuruish.org&headerType=none&type=tcp&allowInsecure=0&sni=kuruish.org#IN 🇮🇳 | @Raydikalx | 60EC2D
+vless://03fcc618-b93d-6796-6aed-8a38c975d581@kuruish.org:443?security=tls&sni=kuruish.org&type=tcp#IN 🇮🇳 | @Raydikalx | AF2299
+vless://364D2D52-E61E-4E52-80EC-2BC6BDF15349@fr-free.fastestrelay.com:443?path=%2F700gvl&security=tls&encryption=none&insecure=0&host=fr-free.fastestrelay.com&fp=qq&type=ws&allowInsecure=0&sni=fr-free.fastestrelay.com#NL 🇳🇱 | @Raydikalx | BC22AC
+vless://a1740f4c-a0c4-4f8d-b72c-7bdf50ec1193@185.220.68.226:20205?path=%2F%40Marisa_kristi&security=tls&encryption=none&insecure=0&host=jr61rsc8fog5f.l6yr5b4ialxnf2ll2zcsgmlqf3u.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=jr61rsc8fog5f.l6yr5b4ialxnf2ll2zcsgmlqf3u.workers.dev#SG 🇸🇬 | @Raydikalx | 3BDC91
+vless://a2d4ddd8-4d3f-49f5-b78b-bdb3eebab9a6@43.130.234.128:443?security=reality&type=raw&sni=www.microsoft.com&fp=firefox&flow=xtls-rprx-vision&pbk=DLYP4CSy4Ey15aYSzcYdwfW4XIuiw3_DuKunNLEDgS4#JP 🇯🇵 | @Raydikalx | 6D1D41
+vless://b73a8f0b-0aad-4272-bd40-bc5d0e918d38@38.59.243.225:4076?security=reality&encryption=none&pbk=MnJgQSRNwrlqHe1jPhOJBEhVCZvcLIajf7CegwtV0Fg&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=aws.amazon.com#⚡ b2n.ir/v2ray-configs | 716
+vmess://eyJhZGQiOiJkb2ctdXMua3VubHVuMDFkbnMuY29tIiwiYWlkIjoiMCIsImlkIjoiOTQ2NGNhNDAtZGQ3NS0zNzQyLWE2MjgtZDkzMWE5ZjQxM2IyIiwibmV0IjoidGNwIiwicG9ydCI6IjIxMDEwIiwicHMiOiJISyDwn4et8J+HsCB8IEBSYXlkaWthbHggfCA3N0RCNjYiLCJzY3kiOiJhdXRvIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
