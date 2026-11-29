@@ -1,6 +1,2 @@
-vless://03fcc618-b93d-6796-6aed-8a38c975d581@kuruish.org:443?security=tls&sni=kuruish.org&type=tcp#IN 🇮🇳 | @Raydikalx | AF2299
-vless://364D2D52-E61E-4E52-80EC-2BC6BDF15349@fr-free.fastestrelay.com:443?path=%2F700gvl&security=tls&encryption=none&insecure=0&host=fr-free.fastestrelay.com&fp=qq&type=ws&allowInsecure=0&sni=fr-free.fastestrelay.com#NL 🇳🇱 | @Raydikalx | BC22AC
-vless://704dfa87-26d2-4535-acb9-348a71c453bb@v1.nimbaha13.ir:8880?encryption=none&host=v1.nimbaha13.ir&path=/dcfrtt&security=none&type=ws#IR 🇮🇷 | @Raydikalx | 58D389
+vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.10:23576?encryption=none&flow=xtls-rprx-vision&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=tcp#FR 🇫🇷 | @Raydikalx | 475D58
 vless://a2d4ddd8-4d3f-49f5-b78b-bdb3eebab9a6@43.130.234.128:443?security=reality&type=raw&sni=www.microsoft.com&fp=firefox&flow=xtls-rprx-vision&pbk=DLYP4CSy4Ey15aYSzcYdwfW4XIuiw3_DuKunNLEDgS4#JP 🇯🇵 | @Raydikalx | 6D1D41
-vless://b73a8f0b-0aad-4272-bd40-bc5d0e918d38@38.59.243.225:4076?security=reality&encryption=none&pbk=MnJgQSRNwrlqHe1jPhOJBEhVCZvcLIajf7CegwtV0Fg&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=aws.amazon.com#⚡ b2n.ir/v2ray-configs | 716
-vless://e73df646-1f62-41bf-8c50-653497d603d0@163.172.213.174:80/?type=ws&encryption=none&flow=&host=SC-TheNetherlands2.09vpn.com&path=/vless/#NL 🇳🇱 | @Raydikalx | D12C0E
