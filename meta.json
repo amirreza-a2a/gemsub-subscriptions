@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T08:46:22Z",
-  "cycle_number": 21,
-  "generic_total": 609,
+  "generated_at": "2026-12-23T09:06:02Z",
+  "cycle_number": 22,
+  "generic_total": 670,
   "generic_vless": 160,
-  "generic_vmess": 76,
+  "generic_vmess": 137,
   "generic_trojan": 0,
   "gemini_total": 0,
   "gemini_vless": 0,
